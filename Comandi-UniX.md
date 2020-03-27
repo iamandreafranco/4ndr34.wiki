@@ -110,18 +110,30 @@ Ricordo brevemente che le directory /sbin/ e /usr/sbin/ contengono file di solit
 
 # Directory /bin/
 arch	:	informazioni sull'architettura del sistema.
+
 bash	:	la shell (interprete di comandi) normalmente usata.
+
 cat	:	mostra il contenuto di un file.
+
 	-n numera le righe.
 	-b salta le righe vuote.
+
 chgrp	:	cambia il gruppo di appartenenza di un file.
+
 chmod	:	modifica i permessi di accesso di un file.
+
 	metodo numerico:
+
 	primo numero (opzionale):
+
 	4 : set user ID
+
 	2 : set group ID
+
 	1 : swappa la text image
+
 	secondo numero; permessi del proprietario:
+
 	4 : lettura
 	2 : scrittura
 	1 : esecuzione
