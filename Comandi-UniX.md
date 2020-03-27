@@ -103,10 +103,10 @@ ulimit	:	controlla le risorse disponibili per la shell.
 
 umask	:	setta i permessi di default per la creazione di nuovi file. 
 
-###############################################################################################
+#
 Di seguito vengono presentati i comandi piu' o meno standard di Linux divisi per directory.
 Ricordo brevemente che le directory /sbin/ e /usr/sbin/ contengono file di solito eseguibili solo dal superutente (root) e di norma non sono inserite nel PATH degli utenti normali (l'elenco di directory in cui si cercano gli eseguibili)
-###############################################################################################
+#
 
 # Directory /bin/
 arch	:	informazioni sull'architettura del sistema.
