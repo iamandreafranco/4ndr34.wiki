@@ -1,63 +1,106 @@
 # Ottenere ulteriori informazioni:
 man	:	formatta e mostra le pagine della guida in linea.
+
 info	:	sistema di consultazione dei manuali tramite ipertesti.
+
 help	:	richiama l'help per i comandi builtin della shell.
+
 history: mostra la storia dei comandi usati nel terminale
 
 # Lavorare con file e directory:
 cd	:	cambia la directory corrente.
+
 ls	:	mostra il contenuto di una directory
+
 cp	:	copia file e directory.
+
 mv	:	muove o rinomina un file o una directory.
+
 rm	:	cancella file e directory.
+
 mkdir	:	crea una directory.
+
 ln	:	crea link a file e directory.
+
 pwd	:	mostra la directory corrente.
+
 chmod	:	modifica i permessi di accesso di un file.
+
 chown	:	cambia il proprietario di un file.
+
 cat	:	mostra il contenuto di un file.
+
 find	:	cerca un file tra le directory.
+
 vi	:	l'editor di testo. l'unico ed il solo.
 
 # Filesystem e processi
 df	:	mostra lo spazio libero sul disco fisso.
+
 free	:	mostra lo stato della memoria.
+
 mount	:	monta un filesystem.
+
 umount	:	disattiva un filesystem.
+
 ps	:	visualizza un elenco dei processi correnti.
+
 kill	:	invia un messaggio (TERM di default) ad un processo.
 
 # Sistema:
 halt	:	chiude il sistema.
+
 reboot	:	riavvia il sistema.
+
 hostname	:	mostra e cambia il nome dell'host.
 
 # Vari:
 startx	:	avvia l'ambiente grafico (X Window System).
+
 date	:	mostra la data.
+
 gzip	:	comprime e decomprime file .gz.
+
 tar	:	crea backup di file (file .tar).
+
 more	:	separa l'output in piu' pagine (anche less).
+
 reset	:	resetta il terminale alle impostazioni iniziali.
+
 lynx	:	browser web solo testo.
+
 zip e unzip	:	comprime e decomprime file .zip.
 
 # Shell builtin: comandi interni alla shell bash non sono considerati i comandi specifici della programmazione.
 per maggiori informazioni sui comandi builtin: help ‘nome_comando’
 alias	:	definisce alias di comandi.
+
 bg	:	manda un processo sospeso in background.
+
 cd	:	cambia la directory corrente.
+
 exec	:	sistituisce la shell corrente con un nuovo processo.
+
 exit	:	chiude la shell.
+
 export	:	esporta una variabile nelle shell figlie.
+
 fg	:	porta in foreground un processo.
+
 help	:	richiama l'help per i comandi builtin.
+
 history	:	mostra l'history della shell.
+
 jobs	:	mostra i processi fatti partire dalla shell corrente.
+
 logout	:	esce da una shell di login.
+
 set	:	setta una variabile.
+
 type	:	mostra dove si trova l'eseguibile di un comando.
+
 ulimit	:	controlla le risorse disponibili per la shell.
+
 umask	:	setta i permessi di default per la creazione di nuovi file. 
 
 ###############################################################################################
